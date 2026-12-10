@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Reproducibility code for the non-isothermal, variable-density Cahn-Hilliard-Bingham model"
+type: software
+license: MIT
+authors:
+  - family-names: González-Andrade
+    given-names: Sergio
+    affiliation: "MODEMAT Research Center in Mathematical Modeling and Optimization, Ecuador"
+  - family-names: Méndez Silva
+    given-names: Paul E.
+    affiliation: "Departamento de Matemática, Escuela Politécnica Nacional, Quito, Ecuador"
+keywords:
+  - Cahn-Hilliard
+  - Bingham
+  - viscoplastic fluids
+  - non-isothermal flow
+  - structure-preserving discretization
+  - finite element method
+  - Firedrake
+# TODO on acceptance: add journal, volume, pages/article number, year and DOI.
+preferred-citation:
+  type: article
+  title: "A non-isothermal, variable-density Cahn-Hilliard-Bingham model"
+  authors:
+    - family-names: González-Andrade
+      given-names: Sergio
+    - family-names: Méndez Silva
+      given-names: Paul E.
+  year: 2026

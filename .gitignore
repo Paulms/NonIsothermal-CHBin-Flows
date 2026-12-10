@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.venv/
+*.pyc
+results/
+figures/
+*.h5
+*.pvd
+*.vtu
+.pytest_cache/
